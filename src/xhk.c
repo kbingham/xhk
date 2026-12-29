@@ -720,7 +720,7 @@ int xlib_test(void)
 
 int main(int argc, char **argv)
 {
-    char opt;
+    int opt;
 
     REPORT("\n-- HalfKey Xorg Driver Utility %s --\n", VERSION);
 
